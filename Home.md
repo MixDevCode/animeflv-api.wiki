@@ -1,4 +1,4 @@
-Bienvenidos a la wiki de animeflv-api-ts!
+Bienvenidos a la wiki de animeflv-api!
 ===========================
 
 Una librería para interactuar con la web llamada animeflv. Esta librería ofrece una serie de funciones que le permitirán acceder a una gran cantidad de información relacionada con anime, como los últimos lanzamientos, detalles de cada uno, detalles de episodios, entre otros.
@@ -7,16 +7,16 @@ Una de las principales ventajas de esta librería es que está escrita en TypeSc
 
 En esta wiki encontrará información detallada sobre cada una de las funciones disponibles en la librería, así como también los diferentes tipos de respuestas y parámetros que pueden recibir. También encontrará ejemplos de código para ayudarlo a comprender mejor cómo utilizar la librería en su proyecto.
 
-En resumen, animeflv-api-ts es una excelente opción para aquellos que buscan interactuar con la web de animeflv de una manera sencilla y segura. Esperamos que esta wiki sea de gran ayuda para su trabajo y que disfrute utilizando la librería en sus proyectos.
+En resumen, animeflv-api es una excelente opción para aquellos que buscan interactuar con la web de animeflv de una manera sencilla y segura. Esperamos que esta wiki sea de gran ayuda para su trabajo y que disfrute utilizando la librería en sus proyectos.
 
 Links Útiles
 ------------
 
-### Links de animeflv-api-ts
+### Links de animeflv-api
 
-* [Repositorio](https://github.com/MixDevCode/animeflv-api-ts)
-* [Paquete NPM](https://www.npmjs.com/package/animeflv-api-ts)
-* [Wiki](https://github.com/MixDevCode/animeflv-api-ts/wiki)
+* [Repositorio](https://github.com/MixDevCode/animeflv-api)
+* [Paquete NPM](https://www.npmjs.com/package/animeflv-api)
+* [Wiki](https://github.com/MixDevCode/animeflv-api/wiki)
 
 ### Funciones
 
@@ -45,5 +45,5 @@ Links Útiles
 
 ### Otros
 
-* [Acerca de](https://github.com/MixDevCode/animeflv-api-ts#readme)
-* [Licencia](https://github.com/MixDevCode/animeflv-api-ts/blob/master/LICENCE#L1)
+* [Acerca de](https://github.com/MixDevCode/animeflv-api#readme)
+* [Licencia](https://github.com/MixDevCode/animeflv-api/blob/master/LICENCE#L1)
