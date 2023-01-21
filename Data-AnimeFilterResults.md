@@ -1,6 +1,6 @@
 # AnimeFilterResults
 ```ts
-AnimeFilterResults {
+interface AnimeFilterResults {
     previousPage: string | null // Cadena de Caracteres o Nulo
     nextPage: string | null // Cadena de Caracteres o Nulo
     foundPages: number // Número
