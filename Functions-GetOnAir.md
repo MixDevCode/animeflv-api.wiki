@@ -6,7 +6,7 @@ La función `getOnAir` busca en el sitio web y devuelve un arreglo con los anime
 
 ### TypeScript
 ```ts
-import { getOnAir } from 'animeflv-api-ts';
+import { getOnAir } from 'animeflv-api';
 
 getOnAir().then((result) => {
     console.log(result);
@@ -14,7 +14,7 @@ getOnAir().then((result) => {
 ```
 ### JavaScript
 ```js
-const { getOnAir } = require('animeflv-api-ts');
+const { getOnAir } = require('animeflv-api');
 
 getOnAir().then((result) => {
     console.log(result);
