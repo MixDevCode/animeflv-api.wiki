@@ -12,7 +12,7 @@ La función `searchAnimesByFilter` busca en el sitio web usando los filtros dete
 
 ### TypeScript
 ```ts
-import { searchAnimesByFilter } from 'animeflv-api-ts';
+import { searchAnimesByFilter } from 'animeflv-api';
 
 searchAnimesByFilter({
     types: ["Anime"],
@@ -25,7 +25,7 @@ searchAnimesByFilter({
 
 ### JavaScript
 ```js
-const { searchAnimesByFilter } = require('animeflv-api-ts');
+const { searchAnimesByFilter } = require('animeflv-api');
 
 searchAnimesByFilter({
     types: ["Anime"],
