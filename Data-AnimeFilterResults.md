@@ -4,7 +4,7 @@ AnimeFilterResults {
     previousPage: string | null // Cadena de Caracteres o Nulo
     nextPage: string | null // Cadena de Caracteres o Nulo
     foundPages: number // Número
-    data: SearchAnimeData[] // Objeto de tipo SearchAnimeData
+    data: SearchAnimeData[] // Arreglo de tipo SearchAnimeData
 }
 ```
 
