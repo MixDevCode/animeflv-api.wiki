@@ -1,4 +1,4 @@
-[Documentación de animeflv-api-ts](https://github.com/MixDevCode/animeflv-api-ts/wiki)
+[Documentación de animeflv-api](https://github.com/MixDevCode/animeflv-api/wiki)
 ===========================
 
 ### Funciones
@@ -28,5 +28,5 @@
 
 ### Otros
 
-* [Acerca de](https://github.com/MixDevCode/animeflv-api-ts#readme)
-* [Licencia](https://github.com/MixDevCode/animeflv-api-ts/blob/master/LICENCE#L1)
+* [Acerca de](https://github.com/MixDevCode/animeflv-api#readme)
+* [Licencia](https://github.com/MixDevCode/animeflv-api/blob/master/LICENCE#L1)
