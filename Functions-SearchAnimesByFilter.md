@@ -25,7 +25,7 @@ searchAnimesByFilter({
 
 ### JavaScript
 ```js
-const { searchAnime } = require('animeflv-api-ts');
+const { searchAnimesByFilter } = require('animeflv-api-ts');
 
 searchAnimesByFilter({
     types: ["Anime"],
