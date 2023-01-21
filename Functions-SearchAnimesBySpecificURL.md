@@ -10,7 +10,7 @@ La función `searchAnimesBySpecificURL` busca en el sitio web usando la url dete
 
 ### TypeScript
 ```ts
-import { searchAnimesBySpecificURL } from 'animeflv-api-ts';
+import { searchAnimesBySpecificURL } from 'animeflv-api';
 
 searchAnimesBySpecificURL("https://www3.animeflv.net/browse?page=7").then((result) => {
     console.log(result);
@@ -19,7 +19,7 @@ searchAnimesBySpecificURL("https://www3.animeflv.net/browse?page=7").then((resul
 
 ### JavaScript
 ```js
-const { searchAnimesBySpecificURL } = require('animeflv-api-ts');
+const { searchAnimesBySpecificURL } = require('animeflv-api');
 
 searchAnimesBySpecificURL("https://www3.animeflv.net/browse?page=7").then((result) => {
     console.log(result);
