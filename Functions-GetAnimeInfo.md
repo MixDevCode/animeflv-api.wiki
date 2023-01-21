@@ -12,7 +12,7 @@ La función `getAnimeInfo` busca en la web y devuelve un objeto con información
 
 ### TypeScript
 ```ts
-import { getAnimeInfo } from 'animeflv-api-ts';
+import { getAnimeInfo } from 'animeflv-api';
 
 getAnimeInfo("overlord").then((result) => {
     console.log(result);
@@ -20,7 +20,7 @@ getAnimeInfo("overlord").then((result) => {
 ```
 ### JavaScript
 ```js
-const { getAnimeInfo } = require('animeflv-api-ts');
+const { getAnimeInfo } = require('animeflv-api');
 
 getAnimeInfo("overlord").then((result) => {
     console.log(result);
