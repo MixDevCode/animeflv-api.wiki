@@ -10,7 +10,7 @@ La función `searchAnime` busca en el sitio web y devuelve un objeto con lo enco
 
 ### TypeScript
 ```ts
-import { searchAnime } from 'animeflv-api-ts';
+import { searchAnime } from 'animeflv-api';
 
 searchAnime("Overlord").then((result) => {
     console.log(result);
@@ -18,7 +18,7 @@ searchAnime("Overlord").then((result) => {
 ```
 ### JavaScript
 ```js
-const { searchAnime } = require('animeflv-api-ts');
+const { searchAnime } = require('animeflv-api');
 
 searchAnime("Overlord").then((result) => {
     console.log(result);
