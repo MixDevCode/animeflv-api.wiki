@@ -17,6 +17,11 @@
 * [AnimeFilterResults](Data-AnimeFilterResults)
 * [AnimeData](Data-AnimeData)
 * [SearchAnimeData](Data-SearchAnimeData)
+* [FilterOptions](Data-FilterOptions)
+* [AnimeType](Data-AnimeType)
+* [AnimeGenre](Data-AnimeGenre)
+* [AnimeStatus](Data-AnimeStatus)
+* [FilterOrder](Data-FilterOrder)
 
 ### Otros
 
