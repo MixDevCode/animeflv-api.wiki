@@ -6,7 +6,7 @@ interface SearchAnimeData {
     synopsis: string // Cadena de Caracteres
     rating: string // Cadena de Caracteres
     id: string // Cadena de Caracteres
-    type: AnimeType // Objeto de tipo AnimeType
+    type: AnimeType // Cadena de Caracteres de tipo AnimeType
     url: string // Cadena de Caracteres
 }
 ```
