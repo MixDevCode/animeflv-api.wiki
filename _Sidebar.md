@@ -10,18 +10,21 @@
 * [getOnAir](Functions-GetOnAir)
 * [getAnimeInfo](Functions-GetAnimeInfo)
 
-### Tipo de Datos
+### Tipos de Datos
 
-* [AnimeOnAirData](Data-AnimeOnAirData)
-* [ChapterData](Data-ChapterData)
-* [AnimeFilterResults](Data-AnimeFilterResults)
-* [AnimeData](Data-AnimeData)
-* [SearchAnimeData](Data-SearchAnimeData)
-* [FilterOptions](Data-FilterOptions)
-* [AnimeType](Data-AnimeType)
-* [AnimeGenre](Data-AnimeGenre)
-* [AnimeStatus](Data-AnimeStatus)
-* [FilterOrder](Data-FilterOrder)
+* [AnimeFilterResults](Datatypes#animefilterresults)
+* [SearchAnimeData](Datatypes#searchanimedata)
+* [AnimeData](Datatypes#animedata)
+* [ChapterData](Datatypes#chapterdata)
+* [AnimeOnAirData](Datatypes#animeonairdata)
+* [FilterOptions](Datatypes#filteroptions)
+
+### Constantes
+
+* [AnimeGenres](Constants#animegenres)
+* [AnimeStatuses](Constants#animestatuses)
+* [AnimeTypes](Constants#animetypes)
+* [FilterOrder](Constants#filterorder)
 
 ### Otros
 
