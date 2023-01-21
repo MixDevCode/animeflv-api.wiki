@@ -6,7 +6,7 @@ La función `getLatest` busca en el sitio web y devuelve un arreglo con los últ
 
 ### TypeScript
 ```ts
-import { getLatest } from 'animeflv-api-ts';
+import { getLatest } from 'animeflv-api';
 
 getLatest().then((result) => {
     console.log(result);
@@ -14,7 +14,7 @@ getLatest().then((result) => {
 ```
 ### JavaScript
 ```js
-const { getLatest } = require('animeflv-api-ts');
+const { getLatest } = require('animeflv-api');
 
 getLatest().then((result) => {
     console.log(result);
