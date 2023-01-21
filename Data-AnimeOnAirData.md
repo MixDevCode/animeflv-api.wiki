@@ -1,10 +1,11 @@
 # AnimeOnAirData
 ```ts
 interface AnimeOnAirData {
-    title: string // Título del Anime
-    type: AnimeType // Tipo del Anime
-    id: string // // Id del Anime (Esto tiene relación con la función getAnimeInfo)
-    url: string // Link del anime
+    title: string // Cadena de Caracteres
+    type: AnimeType // Cadena de Caracteres de tipo AnimeType
+    id: string // // Cadena de Caracteres
+    url: string // Cadena de Caracteres
 }
+```
 
 > **Note** Para saber más acerca del atributo `type`, visite [AnimeType](Data-AnimeType).
