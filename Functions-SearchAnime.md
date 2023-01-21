@@ -26,7 +26,7 @@ searchAnime("Overlord").then((result) => {
 ```
 
 ## Respuesta
-Devuelve un JSON de tipo [AnimeFilterResults](Data-AnimeFilterResults).
+Devuelve un JSON de tipo [AnimeFilterResults](Datatypes#animefilterresults).
 
 > **Note** En caso de error, devuelve `null`.
 
