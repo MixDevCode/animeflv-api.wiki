@@ -21,7 +21,7 @@ interface AnimeFilterResults {
 interface SearchAnimeData {
     /** Título del animé */
     title: string 
-    /** URL de la caratula del animé */
+    /** URL de la carátula del animé */
     cover: string 
     /** La sinopsis (descripción) del animé */
     synopsis: string
@@ -51,7 +51,7 @@ interface AnimeData {
     rating: string 
     /** El tipo de anime: "OVA" | "Anime" | "Película" | "Especial" */
     type: AnimeType
-    /** URL a la caratula de este animé */
+    /** URL a la carátula de este animé */
     cover: string 
     /** Sinopsis o descripción del animé */
     synopsis: string
