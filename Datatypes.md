@@ -2,10 +2,15 @@
 ## AnimeFilterResults
 ```ts
 interface AnimeFilterResults {
-    previousPage: string | null // Cadena de Caracteres o Nulo
-    nextPage: string | null // Cadena de Caracteres o Nulo
-    foundPages: number // Número
-    data: SearchAnimeData[] // Arreglo de tipo SearchAnimeData
+
+    /** URL a la página anterior, o null en caso de no haber*/ 
+    previousPage: string | null
+    /** URL a la página siguiente, o null en caso de no haber*/
+    nextPage: string | null
+    /** Número de páginas con resultados de la búsqueda realizada */
+    foundPages: number
+    /** Los animés encontrados en la búsqueda */
+    data: SearchAnimeData[] 
 }
 ```
 
@@ -14,13 +19,20 @@ interface AnimeFilterResults {
 ## SearchAnimeData
 ```ts
 interface SearchAnimeData {
-    title: string // Cadena de Caracteres
-    cover: string // Cadena de Caracteres
-    synopsis: string // Cadena de Caracteres
-    rating: string // Cadena de Caracteres
-    id: string // Cadena de Caracteres
-    type: AnimeType // Cadena de Caracteres de tipo AnimeTypes
-    url: string // Cadena de Caracteres
+    /** Título del animé */
+    title: string 
+    /** URL de la caratula del animé */
+    cover: string 
+    /** La sinopsis (descripción) del animé */
+    synopsis: string
+    /** Evaluación de estrellas del animé */
+    rating: string
+    /** Id del animé */
+    id: string
+    /** El tipo de anime: OVA | Anime | Película | Especial */
+    type: AnimeType
+    /** La URL directa a la página de éste animé */
+    url: string 
 }
 ```
 
@@ -29,16 +41,26 @@ interface SearchAnimeData {
 ## AnimeData
 ```ts
 interface AnimeData {
-    title: string // Cadena de Caracteres
-    alternative_titles: string[] // Arreglo de Cadena de Caracteres
-    status: AnimeStatus // Cadena de Caracteres de tipo AnimeStatuses
-    rating: string // Cadena de Caracteres
-    type: AnimeType // Cadena de Caracteres de tipo AnimeTypes
-    cover: string // Cadena de Caracteres
-    synopsis: string // Cadena de Caracteres
-    genres: AnimeGenre[] // Arreglo de tipo AnimeGenres
-    episodes: number // Número
-    url: string // Cadena de Caracteres
+    /** Titulo del animé */
+    title: string 
+    /** Array con titulos alternativos de este animé */
+    alternative_titles: string[]
+    /** Estado de este animé: "En emision" | "Finalizado" | "Proximamente" */
+    status: AnimeStatus
+    /** Evaluación de estrellas de este animé */
+    rating: string 
+    /** El tipo de anime: "OVA" | "Anime" | "Película" | "Especial" */
+    type: AnimeType
+    /** URL a la caratula de este animé */
+    cover: string 
+    /** Sinopsis o descripción del animé */
+    synopsis: string
+    /** Array con los géneros (etiquetas) del anime */
+    genres: AnimeGenre[]
+    /** Número de episodios que tiene este animé */
+    episodes: number
+    /** La URL directa a la pagina del animé */
+    url: string 
 }
 ```
 
@@ -47,20 +69,28 @@ interface AnimeData {
 ## ChapterData
 ```ts
 interface ChapterData {
-    title: string // Cadena de Caracteres
-    chapter: number // Número
-    cover: string // Cadena de Caracteres
-    url: string // Cadena de Caracteres
+    /** Título del episodio */
+    title: string
+    /** Número del episodio */
+    chapter: number
+    /** URL del thumbnail de este episodio */
+    cover: string
+    /** URL directa del episodio */
+    url: string 
 }
 ```
 
 ## AnimeOnAirData
 ```ts
 interface AnimeOnAirData {
-    title: string // Cadena de Caracteres
-    type: AnimeType // Cadena de Caracteres de tipo AnimeTypes
-    id: string // // Cadena de Caracteres
-    url: string // Cadena de Caracteres
+    /** Título del animé */
+    title: string 
+    /** El tipo de anime: "OVA" | "Anime" | "Película" | "Especial" */
+    type: AnimeType
+    /** La id de este animé */
+    id: string
+    /** La URL directa a la página de este anime */
+    url: string
 }
 ```
 
@@ -69,10 +99,14 @@ interface AnimeOnAirData {
 ## FilterOptions
 ```ts
 interface FilterOptions {
-    genres?: AnimeGenre[] // Arreglo de tipo AnimeGenre
-    types?: AnimeType[] // Areglo de tipo AnimeType
-    statuses?: AnimeStatus[] // Arreglo de tipo AnimeStatus
-    order?: FilterOrder // Cadena de Caracteres de tipo FilterOrder
+    /** Lista de generos para la búsqueda */
+    genres?: AnimeGenre[]
+    /** Lista de tipos para la búsqueda */
+    types?: AnimeType[]
+    /** Los statuses de los animés para filtrar */
+    statuses?: AnimeStatus[]
+    /** El orden en el que se recibirán los animés */
+    order?: FilterOrder
 }
 ```
 
