@@ -1,7 +1,7 @@
 # Tipos de Datos
-## SearchAnimeData
+## SearchAnimeResults
 ```ts
-interface SearchAnimeData {
+interface SearchAnimeResults {
 
     /** URL a la página anterior, o null en caso de no haber*/ 
     previousPage: string | null
