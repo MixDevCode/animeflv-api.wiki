@@ -1,7 +1,7 @@
 # Tipos de Datos
-## AnimeFilterResults
+## SearchAnimeData
 ```ts
-interface AnimeFilterResults {
+interface SearchAnimeData {
 
     /** URL a la página anterior, o null en caso de no haber*/ 
     previousPage: string | null
@@ -10,15 +10,18 @@ interface AnimeFilterResults {
     /** Número de páginas con resultados de la búsqueda realizada */
     foundPages: number
     /** Los animés encontrados en la búsqueda */
-    data: SearchAnimeData[] 
+    data: PartialAnimeData[] 
 }
 ```
 
-> **Note** Para saber más acerca del atributo `data`, visite [SearchAnimeData](#searchanimedata).
+> **Note** Para saber más acerca del atributo `data`, visite [PartialAnimeData](#PartialAnimeData).
 
-## SearchAnimeData
+## FilterAnimeResults
+> Este tipo se extiende de `SearchAnimeResults`.
+
+## PartialAnimeData
 ```ts
-interface SearchAnimeData {
+interface PartialAnimeData {
     /** Título del animé */
     title: string 
     /** URL de la carátula del animé */
